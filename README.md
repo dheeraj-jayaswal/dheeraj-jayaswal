@@ -12,7 +12,6 @@
 - 🎯 **Primary Focus** — Web Application & API Security — Offensive Security Consulting
 - 🏆 **Experience** — 16+ Years in IT | 10+ Years in Offensive Security
 - 🔎 **Edge** — Started as a full-stack developer (ASP.NET / SQL Server) — I think like a developer and attack like a hacker
-- 🎓 **Pursuing** — OSWE — OffSec Web Expert (OSCE3 track)
 - 🏢 **Domains** — Income Tax · Banking · Retail · E-commerce · Freight Logistics · Education
 - 📝 **Sharing** — Enterprise pentest field notes, methodology, and practical write-ups across the repos below
 
@@ -135,9 +134,9 @@ I approach every engagement in three phases: **understand before you attack** (r
 | AWS Certified Solutions Architect – Associate | Amazon Web Services | ✅ 2022 |
 | AWS Certified Cloud Practitioner | Amazon Web Services | ✅ 2022 |
 | Executive Certificate in Cyber Security | IIT Kanpur | ✅ 2026 |
-| OSWE — OffSec Web Expert (OSCE3 track) | OffSec | 🔄 In Progress |
+| OSWE — OffSec Web Expert (OSCE3 track) | OffSec | ✅ 2026 |
 
-**Future direction — Red Teaming:** OSCP → CRTO → OSEP, CRTP, CRTL, CRTE
+**Future direction — ✅ Red Teaming:** OSCP → CRTO → OSEP, CRTP, CRTL, CRTE
 
 ---
 
