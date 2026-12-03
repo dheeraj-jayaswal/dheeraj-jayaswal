@@ -119,7 +119,7 @@ I approach every engagement in three phases: **understand before you attack** (r
 
 ```
 💼 Total IT Experience      16+ years
-🔒 Offensive Security        9+ years
+🔒 Offensive Security        10+ years
 🐛 Critical/High Findings   200+ across enterprise engagements
 🏢 Domains Tested           Income Tax · Banking · Retail · E-commerce · Freight Logistics · Education
 📚 Public Write-ups         9 active repositories, 100+ original articles and references
