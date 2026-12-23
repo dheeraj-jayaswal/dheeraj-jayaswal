@@ -135,8 +135,12 @@ I approach every engagement in three phases: **understand before you attack** (r
 | AWS Certified Cloud Practitioner | Amazon Web Services | ✅ 2022 |
 | Executive Certificate in Cyber Security | IIT Kanpur | ✅ 2026 |
 | OSWE — OffSec Web Expert (OSCE3 track) | OffSec | ✅ 2026 |
+| OSEP — OffSec Experienced Penetration Tester | OffSec | ✅ 2026 |
+| CRTP — Certified Red Team Professional | Altered Security | ✅ 2026 |
+| CRTL — Certified Red Team Lead | Zero-Point Security (Fortra) | ✅ 2026 |
+| CRTO — Certified Red Team Operator | Zero-Point Security (Fortra) | ✅ 2026 |
 
-**Future direction — ✅ Red Teaming:** OSCP → CRTO → OSEP, CRTP, CRTL, CRTE
+**Future direction — Red Teaming:** OSCP · OSED · CRTE (→ OSCE3)
 
 ---
 
