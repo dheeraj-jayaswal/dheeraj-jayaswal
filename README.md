@@ -24,10 +24,13 @@
 | ⭐ [From-Dev-To-Attacker](https://github.com/dheeraj-jayaswal/From-Dev-To-Attacker) | My flagship field journal — 67 original write-ups on vulnerability patterns, written from a developer's lens, with enterprise domain-impact framing across Income Tax, Banking, Retail, E-commerce, Freight Logistics, and Education |
 | ⭐ [CICD-Goat-Vapt-Writeup](https://github.com/dheeraj-jayaswal/CICD-Goat-Vapt-Writeup) | Full VAPT writeup against OWASP CICD-Goat — 16 findings including CVE-2024-23897, mapped to the OWASP Top 10 CI/CD Security Risks, with PoCs and interview-ready summaries |
 | 🌱 [From-Pentester-To-Red-Teamer](https://github.com/dheeraj-jayaswal/From-Pentester-To-Red-Teamer) | My structured 24-month roadmap for transitioning from Web/API pentesting into Red Teaming — phases, labs, certifications, and progress tracked openly as I work through it |
-| ⭐ [AppSec-From-The-Trenches](https://github.com/dheeraj-jayaswal/AppSec-From-The-Trenches) | Pentest tools & methodology reference — how I actually use Burp Suite, Nmap, Metasploit, Hydra, Hashcat, and more, plus my WAPT methodology |
-| ⭐ [API-From-The-Trenches](https://github.com/dheeraj-jayaswal/API-From-The-Trenches) | Deep-dive API security series — OWASP API Top 10 coverage, BOLA, JWT attacks, GraphQL testing, full methodology |
+| ⭐ [AppSec-From-The-Trenches](https://github.com/dheeraj-jayaswal/AppSec-From-The-Trenches) | Web AppSec tools & methodology reference — Burp Suite, Nmap, Metasploit, Hydra, Hashcat and more, plus my WAPT methodology — now with runnable vuln→fix skill-drill labs and a deliberately-vulnerable local target app |
+| ⭐ [API-From-The-Trenches](https://github.com/dheeraj-jayaswal/API-From-The-Trenches) | Deep-dive API security series — the full OWASP API Top 10 (2023) + GraphQL (BOLA, BFLA, BOPLA, JWT, SSRF…) with runnable offline labs and a local vulnerable JSON API target |
+| ⭐ [AI-LLM-From-The-Trenches](https://github.com/dheeraj-jayaswal/AI-LLM-From-The-Trenches) | LLM & agentic-AI security series — OWASP LLM/ASI risks (prompt injection, tool-abuse, RAG poisoning, the lethal trifecta) with runnable offline labs, a run_all harness, CI, and an optional real-model tier |
+| ⭐ [Cloud-From-The-Trenches](https://github.com/dheeraj-jayaswal/Cloud-From-The-Trenches) | Cloud security series — IAM privilege-escalation, SSRF-to-metadata, Kubernetes/registry, cross-account trust, IaC & governance — with runnable offline labs and an optional LocalStack tier |
+| ⭐ [Mobile-From-The-Trenches](https://github.com/dheeraj-jayaswal/Mobile-From-The-Trenches) | Mobile (Android/iOS) security series — storage, pinning, IPC, biometrics, reversing, deep-links, overlays, backup/sync — with runnable offline labs and an optional MobSF/Frida tier |
 | 🚀 [Bug-Bounty-Hunting-Companion](https://github.com/dheeraj-jayaswal/Bug-Bounty-Hunting-Companion) | Real, publicly-disclosed bug bounty reports broken into reproducible checklists |
-| 🚀 [DarkWeb-From-The-Trenches](https://github.com/dheeraj-jayaswal/DarkWeb-From-The-Trenches) | Threat intelligence & dark web OSINT methodology — credential leak monitoring, ransomware tracking, pre-engagement TI |
+| 🚀 [DarkWeb-From-The-Trenches](https://github.com/dheeraj-jayaswal/DarkWeb-From-The-Trenches) | Threat intelligence & dark web OSINT methodology — credential-leak monitoring, ransomware tracking, pre-engagement TI — with defensive, synthetic-data analyst drills |
 | 🚀 [.pcap-Arsenal](https://github.com/dheeraj-jayaswal/.pcap-Arsenal) | Packet captures organized by protocol, for Web/API/Network-layer analysis and learning |
 | 🌟 [Pentest-Engagement-Playbook](https://github.com/dheeraj-jayaswal/Pentest-Engagement-Playbook) | Consultant-grade scoping, ROE, severity rationale, and executive reporting templates — the client-facing operational playbook behind an engagement |
 
@@ -121,7 +124,7 @@ I approach every engagement in three phases: **understand before you attack** (r
 🔒 Offensive Security        10+ years
 🐛 Critical/High Findings   200+ across enterprise engagements
 🏢 Domains Tested           Income Tax · Banking · Retail · E-commerce · Freight Logistics · Education
-📚 Public Write-ups         9 active repositories, 100+ original articles and references
+📚 Public Write-ups         12 active repositories, 100+ articles, references, and runnable labs
 ```
 
 ---
