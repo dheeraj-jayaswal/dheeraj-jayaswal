@@ -23,6 +23,7 @@
 |---|---|
 | ⭐ [From-Dev-To-Attacker](https://github.com/dheeraj-jayaswal/From-Dev-To-Attacker) | My flagship field journal — 67 original write-ups on vulnerability patterns, written from a developer's lens, with enterprise domain-impact framing across Income Tax, Banking, Retail, E-commerce, Freight Logistics, and Education |
 | ⭐ [CICD-Goat-Vapt-Writeup](https://github.com/dheeraj-jayaswal/CICD-Goat-Vapt-Writeup) | Full VAPT writeup against OWASP CICD-Goat — 16 findings including CVE-2024-23897, mapped to the OWASP Top 10 CI/CD Security Risks, with PoCs and interview-ready summaries |
+| ⭐ [From-Zero-To-CVE](https://github.com/dheeraj-jayaswal/From-Zero-To-CVE) | My end-to-end playbook for taking a vulnerability from discovery to a published CVE with verified credit — CNA routing, responsible disclosure, GHSA/VulDB/MITRE CNA-LR submission walkthroughs, and copy-paste report/advisory/CVSS templates |
 | 🌱 [From-Pentester-To-Red-Teamer](https://github.com/dheeraj-jayaswal/From-Pentester-To-Red-Teamer) | My structured 24-month roadmap for transitioning from Web/API pentesting into Red Teaming — phases, labs, certifications, and progress tracked openly as I work through it |
 | ⭐ [AppSec-From-The-Trenches](https://github.com/dheeraj-jayaswal/AppSec-From-The-Trenches) | Web AppSec tools & methodology reference — Burp Suite, Nmap, Metasploit, Hydra, Hashcat and more, plus my WAPT methodology — now with runnable vuln→fix skill-drill labs and a deliberately-vulnerable local target app |
 | ⭐ [API-From-The-Trenches](https://github.com/dheeraj-jayaswal/API-From-The-Trenches) | Deep-dive API security series — the full OWASP API Top 10 (2023) + GraphQL (BOLA, BFLA, BOPLA, JWT, SSRF…) with runnable offline labs and a local vulnerable JSON API target |
@@ -124,7 +125,7 @@ I approach every engagement in three phases: **understand before you attack** (r
 🔒 Offensive Security        10+ years
 🐛 Critical/High Findings   200+ across enterprise engagements
 🏢 Domains Tested           Income Tax · Banking · Retail · E-commerce · Freight Logistics · Education
-📚 Public Write-ups         12 active repositories, 100+ articles, references, and runnable labs
+📚 Public Write-ups         13 active repositories, 100+ articles, references, and runnable labs
 ```
 
 ---
